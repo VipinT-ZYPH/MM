@@ -1,0 +1,1 @@
+CREATE UNIQUE INDEX IF NOT EXISTS leads_submission_id ON leads(submission_id);
